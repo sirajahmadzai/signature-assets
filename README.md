@@ -1,5 +1,9 @@
-﻿# Signature Assets
+﻿# signature-assets (MOVED)
 
-Permanent host for image assets used in agent email signatures (Zendesk).
+This repository has moved to **[Versaterm-Public-Safety/signature-assets](https://github.com/Versaterm-Public-Safety/signature-assets)**.
 
-Do not delete or rename files. URLs are referenced from Zendesk user signature fields.
+The PNG files in this repo remain available at the same raw URLs so existing pasted Zendesk signatures keep working. Update any new use to point at the org repo:
+
+`https://raw.githubusercontent.com/Versaterm-Public-Safety/signature-assets/main/<file>.png`
+
+See the `Zendesk Information` Confluence page for the current signature template.
